@@ -1,0 +1,41 @@
+{
+    "contexts": [
+        {
+            "id": "NETFLIX",
+            "display_name": "Netflix",
+            "browser": "chrome.exe",
+            "title_keyword": "Netflix"
+        },
+        {
+            "id": "YOUTUBE",
+            "display_name": "YouTube",
+            "browser": "msedge.exe",
+            "title_keyword": "YouTube"
+        },
+        {
+            "id": "GMAIL",
+            "display_name": "Gmail",
+            "browser": "msedge.exe",
+            "title_keyword": "Gmail"
+        },
+        {
+            "id": "flipkart",
+            "display_name": "Online",
+            "browser": "msedge.exe",
+            "title_keyword": "Online",
+            "name": "flipkart"
+        },
+        {
+            "id": "WHATSAPP",
+            "display_name": "WHATSAPP",
+            "browser": "msedge.exe",
+            "title_keyword": "WHATSAPP"
+        },
+        {
+            "id": "MYNTRA",
+            "display_name": "Myntra",
+            "browser": "chrome.exe",
+            "title_keyword": "Myntra"
+        }
+    ]
+}

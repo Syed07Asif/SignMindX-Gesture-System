@@ -1,0 +1,44 @@
+{
+    "captures": [
+        {
+            "process_name": "chrome.exe",
+            "window_title": "Netflix India \u2013 Watch Shows Online, Watch Movies Online",
+            "timestamp": "2026-02-27 17:54:53"
+        },
+        {
+            "process_name": "msedge.exe",
+            "window_title": "YouTube - Personal - Microsoft\u200b Edge",
+            "timestamp": "2026-02-28 15:43:41"
+        },
+        {
+            "process_name": "msedge.exe",
+            "window_title": "Log in to continue your learning journey | Udemy and 2 more pages - Personal - Microsoft\u200b Edge",
+            "timestamp": "2026-02-28 16:47:56"
+        },
+        {
+            "process_name": "msedge.exe",
+            "window_title": "Gmail",
+            "timestamp": "2026-03-02 03:40:32"
+        },
+        {
+            "process_name": "msedge.exe",
+            "window_title": "Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers! and 4 more pages - Personal - Microsoft\u200b Edge",
+            "timestamp": "2026-03-02 20:37:04"
+        },
+        {
+            "process_name": "msedge.exe",
+            "window_title": "WHATSAPP",
+            "timestamp": "2026-03-02 20:40:14"
+        },
+        {
+            "process_name": "chrome.exe",
+            "window_title": "Myntra - Google Chrome",
+            "timestamp": "2026-03-02 22:39:40"
+        },
+        {
+            "process_name": "msedge.exe",
+            "window_title": "WhatsApp - Personal - Microsoft\u200b Edge",
+            "timestamp": "2026-03-03 13:50:48"
+        }
+    ]
+}

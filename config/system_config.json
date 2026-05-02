@@ -1,0 +1,66 @@
+{
+    "contexts": [
+        {
+            "id": "GLOBAL",
+            "display_name": "Global Default",
+            "process_names": [],
+            "title_keywords": []
+        },
+        {
+            "id": "CHROME",
+            "display_name": "Google Chrome",
+            "process_names": [
+                "chrome.exe"
+            ],
+            "title_keywords": []
+        },
+        {
+            "id": "POWERPOINT",
+            "display_name": "PowerPoint",
+            "process_names": [
+                "powerpnt.exe"
+            ],
+            "title_keywords": []
+        },
+        {
+            "id": "MS_WORD",
+            "display_name": "MS WORD",
+            "process_names": [
+                "WINWORD.EXE"
+            ],
+            "title_keywords": []
+        },
+        {
+            "id": "EDGE",
+            "display_name": "edge",
+            "process_names": [
+                "msedge.exe"
+            ],
+            "title_keywords": []
+        },
+        {
+            "id": "MSEXCEL",
+            "display_name": "MSEXCEL",
+            "process_names": [
+                "EXCEL.EXE"
+            ],
+            "title_keywords": []
+        },
+        {
+            "id": "PHOTOSHOP",
+            "name": "PHOTOSHOP",
+            "process_names": [
+                "Photoshop.exe"
+            ],
+            "type": "application"
+        },
+        {
+            "id": "BRAVE1",
+            "name": "BRAVE1",
+            "process_names": [
+                "brave.exe"
+            ],
+            "type": "application"
+        }
+    ]
+}

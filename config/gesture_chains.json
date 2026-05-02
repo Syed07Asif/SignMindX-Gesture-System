@@ -1,0 +1,37 @@
+{
+    "chains": [
+        {
+            "sequence": [
+                "peace",
+                "five"
+            ],
+            "context": "NETFLIX",
+            "action_id": "action_9a251213"
+        },
+        {
+            "sequence": [
+                "peace",
+                "five",
+                "four"
+            ],
+            "context": "NETFLIX",
+            "action_id": "action_d1fca9f9"
+        },
+        {
+            "sequence": [
+                "four",
+                "three"
+            ],
+            "context": "MSEXCEL",
+            "action_id": "action_9a251213"
+        },
+        {
+            "sequence": [
+                "peace",
+                "five"
+            ],
+            "context": "MS_WORD",
+            "action_id": "action_43f7e001"
+        }
+    ]
+}

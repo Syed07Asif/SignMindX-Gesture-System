@@ -1,0 +1,22 @@
+[
+    {
+        "gesture_id": "peace",
+        "context": "GLOBAL",
+        "action_id": "action_23882d28"
+    },
+    {
+        "gesture_id": "peace",
+        "context": "NETFLIX",
+        "action_id": "action_4828f03c"
+    },
+    {
+        "gesture_id": "five",
+        "context": "GLOBAL",
+        "action_id": "action_e25eb5b7"
+    },
+    {
+        "gesture_id": "four",
+        "context": "GLOBAL",
+        "action_id": "action_3ccf5a83"
+    }
+]

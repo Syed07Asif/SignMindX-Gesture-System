@@ -1,0 +1,8 @@
+{
+    "terminator_gesture": "thumbs_up",
+    "pending_chain_window_ms": 1300,
+    "chain_timeout_ms": 2500,
+    "motion_threshold": 0.08,
+    "motion_cooldown": 10,
+    "motion_deadzone": 0.01
+}
