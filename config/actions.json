@@ -1,0 +1,255 @@
+{
+    "actions": [
+        {
+            "id": "action_9a251213",
+            "name": "Launch Chatgpt",
+            "type": "macro",
+            "payload": {
+                "steps": [
+                    {
+                        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+                        "type": "launch"
+                    },
+                    {
+                        "ms": 1500,
+                        "type": "delay"
+                    },
+                    {
+                        "text": "chatgpt.com",
+                        "type": "type_text"
+                    },
+                    {
+                        "ms": 500,
+                        "type": "delay"
+                    },
+                    {
+                        "keys": [
+                            "enter"
+                        ],
+                        "type": "keyboard"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "action_93388f2a",
+            "name": "screenshot",
+            "type": "keyboard",
+            "payload": {
+                "keys": [
+                    "win",
+                    "shift",
+                    "s"
+                ]
+            }
+        },
+        {
+            "id": "action_3fc59472",
+            "name": "Open MS Word",
+            "type": "system",
+            "payload": {
+                "path": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE"
+            }
+        },
+        {
+            "id": "action_3dc8463a",
+            "name": "pause",
+            "type": "keyboard",
+            "payload": {
+                "keys": [
+                    "space"
+                ]
+            }
+        },
+        {
+            "id": "action_4828f03c",
+            "name": "Launch FileExplorer - K",
+            "type": "keyboard",
+            "payload": {
+                "keys": [
+                    "win",
+                    "e"
+                ]
+            }
+        },
+        {
+            "id": "action_c613594b",
+            "name": "Scroll up",
+            "type": "mouse",
+            "payload": {
+                "operation": "scroll_up"
+            }
+        },
+        {
+            "id": "action_c7f64c67",
+            "name": "Scroll down",
+            "type": "mouse",
+            "payload": {
+                "operation": "scroll_down"
+            }
+        },
+        {
+            "id": "action_8afd62ce",
+            "name": "Browse_back",
+            "type": "keyboard",
+            "payload": {
+                "keys": [
+                    "alt",
+                    "left"
+                ]
+            }
+        },
+        {
+            "id": "action_c4d3d939",
+            "name": "Browse_next",
+            "type": "keyboard",
+            "payload": {
+                "keys": [
+                    "alt",
+                    "right"
+                ]
+            }
+        },
+        {
+            "id": "action_23882d28",
+            "name": "Open chrome",
+            "type": "system",
+            "payload": {
+                "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+            }
+        },
+        {
+            "id": "action_d55bb4a1",
+            "name": "Launch Amazon",
+            "type": "macro",
+            "payload": {
+                "steps": [
+                    {
+                        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+                        "type": "launch"
+                    },
+                    {
+                        "ms": 1000,
+                        "type": "delay"
+                    },
+                    {
+                        "text": "amazon.com",
+                        "type": "type_text"
+                    },
+                    {
+                        "ms": 500,
+                        "type": "delay"
+                    },
+                    {
+                        "keys": [
+                            "enter"
+                        ],
+                        "type": "keyboard"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "action_e3daba6b",
+            "name": "Launch flipkart",
+            "type": "macro",
+            "payload": {
+                "steps": [
+                    {
+                        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+                        "type": "launch"
+                    },
+                    {
+                        "ms": 1500,
+                        "type": "delay"
+                    },
+                    {
+                        "text": "flipkart.com",
+                        "type": "type_text"
+                    },
+                    {
+                        "ms": 500,
+                        "type": "delay"
+                    },
+                    {
+                        "keys": [
+                            "enter"
+                        ],
+                        "type": "keyboard"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "action_2863ee9e",
+            "name": "Launch Pinterest",
+            "type": "macro",
+            "payload": {
+                "steps": [
+                    {
+                        "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+                        "type": "launch"
+                    },
+                    {
+                        "ms": 500,
+                        "type": "delay"
+                    },
+                    {
+                        "text": "pinterest.com",
+                        "type": "type_text"
+                    },
+                    {
+                        "ms": 500,
+                        "type": "delay"
+                    },
+                    {
+                        "keys": [
+                            "enter"
+                        ],
+                        "type": "keyboard"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "action_7c7a31d7",
+            "name": "Open MS Powerpoint",
+            "type": "system",
+            "payload": {
+                "path": "C:\\Program Files\\Microsoft Office\\root\\Office16\\POWERPNT.EXE"
+            }
+        },
+        {
+            "id": "action_ff58c86b",
+            "name": "Open Jupyter NoteBook",
+            "type": "system",
+            "payload": {
+                "path": "C:\\Users\\asiff\\anaconda3\\python.exe"
+            }
+        },
+        {
+            "id": "action_62a18d0d",
+            "name": "Volume UP",
+            "type": "keyboard",
+            "payload": {
+                "keys": [
+                    "ctrl",
+                    "f2"
+                ]
+            }
+        }
+    ],
+    "motion_mappings": [
+        {
+            "context": "CHROME",
+            "LEFT": "action_8afd62ce",
+            "RIGHT": "action_c4d3d939"
+        },
+        {
+            "context": "GLOBAL",
+            "RIGHT": "action_c4d3d939",
+            "UP": "action_c613594b",
+            "DOWN": "action_c7f64c67"
+        }
+    ]
+}

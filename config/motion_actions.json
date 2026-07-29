@@ -1,0 +1,22 @@
+[
+    {
+        "direction": "LEFT",
+        "action_id": "action_0c182090",
+        "context": "universal"
+    },
+    {
+        "direction": "RIGHT",
+        "action_id": "action_c9fb43c4",
+        "context": "universal"
+    },
+    {
+        "direction": "UP",
+        "action_id": "action_7dccd0cb",
+        "context": "universal"
+    },
+    {
+        "direction": "DOWN",
+        "action_id": "test_action",
+        "context": "universal"
+    }
+]

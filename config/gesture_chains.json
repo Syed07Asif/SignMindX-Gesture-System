@@ -1,0 +1,12 @@
+{
+    "chains": [
+        {
+            "sequence": [
+                "Thumbs_up",
+                "Peace"
+            ],
+            "context": "GLOBAL",
+            "action_id": "action_9a251213"
+        }
+    ]
+}
